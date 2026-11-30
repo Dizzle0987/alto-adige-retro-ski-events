@@ -1,10 +1,10 @@
 {
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-11-30",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 40,
+    "candidates": 42,
     "published": 0,
     "updated": 0,
     "pruned": 0
@@ -225,14 +225,34 @@
       "extraction": {
         "structured": 0,
         "html": 0,
-        "review": 0
+        "review": 1
       },
-      "needsReview": [],
+      "needsReview": [
+        {
+          "title": "Annuncio da verificare",
+          "status": "review",
+          "reason": "unclear-event-title",
+          "venue": "K1",
+          "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+          "evidence": {
+            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/396808163.jpg?width=1024",
+            "page": "https://k-1.bz/en/",
+            "sha256": "eea0d93f5960bec224ad63fe74c2be2f851a4916501e38899bac25df345f429e",
+            "method": "image-ocr"
+          },
+          "excerpt": "%\n\nll\n\nty\n\nff\n\nNN\n\nTerzo\n\n>\n\nu\n\nIN\n\n\\\n\nA\n\ny\n\n/\n\nu\n\nNa\n\nw\n\n\\\n\nP\n\n}\n\n- — a\n\n#\n"
+        }
+      ],
       "media": [
         {
           "kind": "curator",
           "status": "checked",
           "received": 6
+        },
+        {
+          "kind": "image",
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -245,8 +265,99 @@
       "name": "Hexenkessel — Klausberg / Ahrntal",
       "kind": "web",
       "url": "https://www.hexenkessel.bz/",
-      "status": "unavailable",
-      "error": "HTTP 403"
+      "status": "checked",
+      "found": 0,
+      "coverage": "no-readable-events",
+      "extraction": {
+        "structured": 0,
+        "html": 0,
+        "review": 6
+      },
+      "needsReview": [
+        {
+          "title": "Zugleich die nächsten zwei Eventhighlights:",
+          "status": "review",
+          "reason": "multiple-dates",
+          "venue": "Hexenkessel",
+          "location": "Hexenkessel · Cadipietra / Steinhaus, Valle Aurina / Ahrntal",
+          "evidence": {
+            "url": "https://www.instagram.com/p/DDConeDgfpH/",
+            "page": "https://www.hexenkessel.bz/",
+            "publishedAt": "2024-12-01T15:42:16.000Z"
+          },
+          "excerpt": "Noch gar nicht in die Saison gestartet und wieder ein mega Wochenende hinter uns 🤩\n\nAlle Fotos vom Wochenende sind online! 📸\n\nZugleich die nächsten zwei Eventhighlights:\n06.-07.12. 👉 Klausberg WINTER OPENING 🍾\n13.-14.12. 👉 25 Jahre Hexenkessel 🎂\n\nWir freuen uns auf viele bekannte Gesichter und ein paar heiße Partys 🍻"
+        },
+        {
+          "title": "Das war der Krampuslauf 2024 in Steinhaus 🤩",
+          "status": "review",
+          "reason": "past-at-publication",
+          "venue": "Hexenkessel",
+          "location": "Hexenkessel · Cadipietra / Steinhaus, Valle Aurina / Ahrntal",
+          "evidence": {
+            "url": "https://www.instagram.com/p/DC7VHfogiE1/",
+            "page": "https://www.hexenkessel.bz/",
+            "publishedAt": "2024-11-28T19:37:12.000Z"
+          },
+          "excerpt": "Das war der Krampuslauf 2024 in Steinhaus 🤩\n\nEin paar Tage sind vergangen… nun sind alle Fotos vom Krampuslauf online, auf den Facebook Seiten von @dieberglausa & @hexenkessel_klausberg 👹\n\nWas am 23. November alles passiert ist, kann man gar nicht in Worte oder Bilder fassen… deshalb wird in wenigen Monaten das Aftermovie veröffentlicht! Freut euch drauf! 🙈🍻\n\nDanke nochmal dafür die das möglich gemacht haben und für so eine mega Afterparty!!\n\nCheers, \ndie Berglausa und das Hexenkessel Team ✌️"
+        },
+        {
+          "title": "Freitag 👉 Game Night & Afterparty 🥳",
+          "status": "review",
+          "reason": "missing-date",
+          "venue": "Hexenkessel",
+          "location": "Hexenkessel · Cadipietra / Steinhaus, Valle Aurina / Ahrntal",
+          "evidence": {
+            "url": "https://www.instagram.com/p/DC4iQwKAd1i/",
+            "page": "https://www.hexenkessel.bz/",
+            "publishedAt": "2024-11-27T17:34:20.000Z"
+          },
+          "excerpt": "Ein mega Wochenende steht bevor… \n\nFreitag 👉 Game Night & Afterparty 🥳\nSamstag 👉 die ultimative 2€ Party 🍻\n\nUnser Shuttle fährt jeden Freitag & Samstag ab 20.00 Uhr ‼️\n\n#hexenkessel #gamenight #2€party #partytime"
+        },
+        {
+          "title": "Flashback 📸 #Krampuslauf #aftershowparty",
+          "status": "review",
+          "reason": "missing-date",
+          "venue": "Hexenkessel",
+          "location": "Hexenkessel · Cadipietra / Steinhaus, Valle Aurina / Ahrntal",
+          "evidence": {
+            "url": "https://www.instagram.com/reel/DC3b8k-Aj_a/",
+            "page": "https://www.hexenkessel.bz/",
+            "publishedAt": "2024-11-27T07:23:55.000Z"
+          },
+          "excerpt": "Flashback 📸 #Krampuslauf #aftershowparty\n\nWas für ein Lauf und eine Party 🤩 Danke an alle Krampusse, Helfer/innen und Mitwirkende!! Alles hat reibungslos geklappt und ging ohne Komplikationen über die Bühne! Wir freuen uns schon auf die Fotos! 😋\n\nAlle Fotos kommen die Tage auf den Seiten von @dieberglausa und @hexenkessel_klausberg online 🥳"
+        },
+        {
+          "title": "Die Berglausa und der Hexenkessel präsentieren das Krampus-Wochenende an der Talstation vom Klausberg 😈",
+          "status": "review",
+          "reason": "missing-date",
+          "venue": "Hexenkessel",
+          "location": "Hexenkessel · Cadipietra / Steinhaus, Valle Aurina / Ahrntal",
+          "evidence": {
+            "url": "https://www.instagram.com/p/DCkGnfDAO1a/",
+            "page": "https://www.hexenkessel.bz/",
+            "publishedAt": "2024-11-19T19:07:58.000Z"
+          },
+          "excerpt": "Die Berglausa und der Hexenkessel präsentieren das Krampus-Wochenende an der Talstation vom Klausberg 😈\n\nAm Freitag gehts los mit der Warm Up Party mit DJ Willy 🥳 und am Samstag das große Highlight: bereits am Nachmittag haben unsere 3 Glühweinstände sowie den Hexenkessel geöffnet!\n\nAb 20.00 Uhr ist SHOW START vom Krampuslauf! Knapp 20 Gruppen präsentieren einen spektakulären sowie traditionsträchtigen Krampuslauf ‼️\n\nAftershowparty im Hexenkessel bis spät mit DJ Zufällig und DJ Willy! Alle Bereiche sind geöffnet, dass auch jeder Platz hat zu feiern! 🍻\n\nAuch einen Foodtruck haben wir heuer wieder organisiert, damit niemand hungern muss! 😋\n\nWichtig 🏴‍☠️\nIm Hexenkessel ist krampusfreie Zone! Einlass ab 18 Jahren und nur ohne Masken oder Larfen!\n\nAb 19.00 Uhr fährt unser Shuttle und unser großer Bus für kleine und große Gruppen bis 05.00 Uhr morgens!"
+        },
+        {
+          "title": "Annuncio da verificare",
+          "status": "review",
+          "reason": "missing-date",
+          "venue": "Hexenkessel",
+          "location": "Hexenkessel · Cadipietra / Steinhaus, Valle Aurina / Ahrntal",
+          "evidence": {
+            "url": "https://www.instagram.com/p/DCakk7Bon_r/",
+            "page": "https://www.hexenkessel.bz/",
+            "publishedAt": "2024-11-16T02:17:21.000Z"
+          },
+          "excerpt": "Gratuliere an die Gewinner 🤩\n\nDanke an alle fürs mitspielen! Wir freuen uns schon aufs nexte Jahr ‼️"
+        }
+      ],
+      "media": [],
+      "facebook": {
+        "url": "https://www.facebook.com/hexenkessel.klausberg",
+        "status": "reference-only-no-scraping"
+      }
     },
     {
       "id": "ahrntal-krampus-afterparty",
@@ -1705,7 +1816,7 @@
         "author": "k1.kronplatz",
         "ownerId": "5849734189",
         "publishedAt": "2026-11-15T16:01:41.000000Z",
-        "caption": "-6 days until we’re finally partying together again… ❄️🔥\n\nFrom the first beats in the snow to the last song of the night: this is the best feeling, and it’s coming back. 🥹🎧\n\n𝐊𝟏 𝐒𝐄𝐀𝐒𝐎𝐍 𝐎𝐏𝐄𝐍𝐈𝐍𝐆 🎿🪩\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟎.𝟏𝟏. | Indoor 9 p.m. – 2 a.m.\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟏.𝟏𝟏. | Open Air 4 p.m. – midnight | Indoor 4 p.m. – 2 a.m.\n🎧 DJ Juli, DJ Double Dee & DJ Hufe\n\nWho’s ready? 🙋‍♀️🙋‍♂️\n\n#k1 #k1_reischach #seasonopening #countdown #bestfeeling"
+        "caption": "-6 days until we’re finally partying together again… ❄️🔥\n\nFrom the first beats in the snow to the last song of the night: this is the best feeling, and it’s coming back. 🥹🎧\n\n𝐊𝟏 𝐒𝐄𝐀𝐒𝐎𝐍 𝐎𝐏𝐄𝐍𝐈𝐍𝐆 🎿🪩\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟎.𝟏𝟏. | Restaurant and Aprés Ski Day Party from 10 a.m. | Indoor 9 p.m. – 2 a.m. \n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟏.𝟏𝟏. | Open Air 4 p.m. – midnight | Indoor 4 p.m. – 2 a.m.\n🎧 DJ Juli, DJ Double Dee & DJ Hufe\n\nWho’s ready? 🙋‍♀️🙋‍♂️\n\n#k1 #k1_reischach #seasonopening #countdown #bestfeeling"
       },
       "url": "https://www.instagram.com/reel/DfxKW6EkVDL/",
       "kind": "instagram",
@@ -1717,7 +1828,7 @@
       },
       "id": "k1-instagram-widget-396508780",
       "publishedAt": "2026-11-15T16:01:41.000000Z",
-      "excerpt": "-6 days until we’re finally partying together again… ❄️🔥\n\nFrom the first beats in the snow to the last song of the night: this is the best feeling, and it’s coming back. 🥹🎧\n\n𝐊𝟏 𝐒𝐄𝐀𝐒𝐎𝐍 𝐎𝐏𝐄𝐍𝐈𝐍𝐆 🎿🪩\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟎.𝟏𝟏. | Indoor 9 p.m. – 2 a.m.\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟏.𝟏𝟏. | Open Air 4 p.m. – midnight | Indoor 4 p.m. – 2 a.m.\n🎧 DJ Juli, DJ Double Dee & DJ Hufe\n\nWho’s ready? 🙋‍♀️🙋‍♂️\n\n#k1 #k1_reischach #seasonopening #countdown #bestfeeling",
+      "excerpt": "-6 days until we’re finally partying together again… ❄️🔥\n\nFrom the first beats in the snow to the last song of the night: this is the best feeling, and it’s coming back. 🥹🎧\n\n𝐊𝟏 𝐒𝐄𝐀𝐒𝐎𝐍 𝐎𝐏𝐄𝐍𝐈𝐍𝐆 🎿🪩\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟎.𝟏𝟏. | Restaurant and Aprés Ski Day Party from 10 a.m. | Indoor 9 p.m. – 2 a.m. \n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟏.𝟏𝟏. | Open Air 4 p.m. – midnight | Indoor 4 p.m. – 2 a.m.\n🎧 DJ Juli, DJ Double Dee & DJ Hufe\n\nWho’s ready? 🙋‍♀️🙋‍♂️\n\n#k1 #k1_reischach #seasonopening #countdown #bestfeeling",
       "published": false
     },
     {
@@ -1747,6 +1858,29 @@
       "sourceId": "k1-instagram",
       "sourceName": "K1 Kronplatz",
       "evidence": {
+        "url": "https://www.instagram.com/p/DgE_KKuDL8I/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-11-23T08:48:10.000000Z",
+        "caption": "Thank you, friendssss!! ❤️🔥\n\nWhat a start to the new season… 🥹 Thanks to everyone who came, to DJ Juli, DJ Double Dee & DJ Hufe and to the whole K1 crew! 🙌\n\nFind yourself & tag your crew! 📸👇\n\n#k1 #k1_reischach #thankyou #seasonopening #season2627 kronplatz"
+      },
+      "url": "https://www.instagram.com/p/DgE_KKuDL8I/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "missing-date",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "missing-date"
+      },
+      "id": "k1-instagram-widget-396808163",
+      "publishedAt": "2026-11-23T08:48:10.000000Z",
+      "excerpt": "Thank you, friendssss!! ❤️🔥\n\nWhat a start to the new season… 🥹 Thanks to everyone who came, to DJ Juli, DJ Double Dee & DJ Hufe and to the whole K1 crew! 🙌\n\nFind yourself & tag your crew! 📸👇\n\n#k1 #k1_reischach #thankyou #seasonopening #season2627 kronplatz",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
         "url": "https://www.instagram.com/reel/DgFm_8CMvgV/",
         "author": "k1.kronplatz",
         "ownerId": "5849734189",
@@ -1764,6 +1898,29 @@
       "id": "k1-instagram-widget-396808162",
       "publishedAt": "2026-11-23T14:36:33.000000Z",
       "excerpt": "looking forward to aprés ski season 🤩🔥🫶🏻🥳\n\n#k1_reischach #k1 #kronplatz #apresski #reischach",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DgNGdZaIGkN/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-11-26T12:26:26.000000Z",
+        "caption": "We’re sooo excited for the new season with you! 🥹🥹\n\nWho’s coming back and where are you from? Drop it in the comments! 🤪👏🤩🥳 \n\n#k1_reischach #k1 #kronplatz #apresski #reischach"
+      },
+      "url": "https://www.instagram.com/reel/DgNGdZaIGkN/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "missing-date",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "missing-date"
+      },
+      "id": "k1-instagram-widget-396912302",
+      "publishedAt": "2026-11-26T12:26:26.000000Z",
+      "excerpt": "We’re sooo excited for the new season with you! 🥹🥹\n\nWho’s coming back and where are you from? Drop it in the comments! 🤪👏🤩🥳 \n\n#k1_reischach #k1 #kronplatz #apresski #reischach",
       "published": false
     }
   ]
