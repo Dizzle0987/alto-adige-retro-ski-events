@@ -1,25 +1,8 @@
 {
   "version": 1,
   "entries": {
-    "20a91998a5f06bc8a4d7fe49e4d873cd9a16a47979654ccc4e42ee1c4e943e5c": {
-      "checkedAt": "2026-11-30T19:20:53.335Z",
-      "assessment": {
-        "title": "Annuncio da verificare",
-        "status": "review",
-        "reason": "unclear-event-title",
-        "venue": "K1",
-        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
-        "evidence": {
-          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/396808163.jpg?width=1024",
-          "page": "https://k-1.bz/en/",
-          "sha256": "eea0d93f5960bec224ad63fe74c2be2f851a4916501e38899bac25df345f429e",
-          "method": "image-ocr"
-        },
-        "excerpt": "%\n\nll\n\nty\n\nff\n\nNN\n\nTerzo\n\n>\n\nu\n\nIN\n\n\\\n\nA\n\ny\n\n/\n\nu\n\nNa\n\nw\n\n\\\n\nP\n\n}\n\n- — a\n\n#\n"
-      }
-    },
     "e86ffb30ceabd59f46740562fba32ff8f149cca03be9aba8ecc736190ecd9fda": {
-      "checkedAt": "2026-11-25T17:18:28.703Z",
+      "checkedAt": "2026-12-03T07:32:14.038Z",
       "assessment": {
         "title": "Annuncio da verificare",
         "status": "review",
@@ -36,7 +19,7 @@
       }
     },
     "b7e87dd937879afba4bf92a7eda51f101bd1bafea3163538dfe26c1e3875c736": {
-      "checkedAt": "2026-11-25T17:18:27.288Z",
+      "checkedAt": "2026-12-03T07:32:12.756Z",
       "assessment": {
         "title": "Annuncio da verificare",
         "status": "review",
@@ -53,7 +36,7 @@
       }
     },
     "f4dcab5eff8667172ae321849725e38a30ecce398734623bc78c87a7c626534f": {
-      "checkedAt": "2026-11-25T17:18:26.390Z",
+      "checkedAt": "2026-12-03T07:32:11.880Z",
       "assessment": {
         "title": "Annuncio da verificare",
         "status": "review",
@@ -69,8 +52,25 @@
         "excerpt": "\\¢\n\nsa |\n\n»\n\n=\n\nu\n\n“ai\n\n(d\n\nVE)\n\nÈ\n\nN\n\nLD\n\nED. è.\n\nLg\n\ne\n\nif\n\nXY\n\neee\n"
       }
     },
+    "9340e03abe166a49ad102e5de69594ccfa8743dcba2a07f8bf5dbc9bcfd8f819": {
+      "checkedAt": "2026-12-03T07:32:11.877Z",
+      "assessment": {
+        "title": "Annuncio da verificare",
+        "status": "review",
+        "reason": "unclear-event-title",
+        "venue": "K1",
+        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+        "evidence": {
+          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397069970.jpg?width=1024",
+          "page": "https://k-1.bz/en/",
+          "sha256": "fc5d7467f7dddf3f99f455e6f34b6c47d86867544c3069c20b87e32c29f2b47e",
+          "method": "image-ocr"
+        },
+        "excerpt": "Ss\n\n+ r i\n\nÈ\n\n«a\n\n_\n\n’F\n\n=\n\nI\n\nKu\n\n—n =\n\nAl\n\nwo\n\nWer\n\nZA\n\nEr.\n\nTrireing g;\n\nry\n"
+      }
+    },
     "eee7d347d12a90ee88c028baff071513968b6bb48f5a09bc1368b6889389b8b8": {
-      "checkedAt": "2026-11-25T17:18:24.861Z",
+      "checkedAt": "2026-12-03T07:32:10.649Z",
       "assessment": {
         "title": "Annuncio da verificare",
         "status": "review",
@@ -87,7 +87,7 @@
       }
     },
     "7cdace1e1c01047e868895a03c199066d10fe0bf5558502939c6526b7d011da9": {
-      "checkedAt": "2026-11-25T17:18:24.703Z",
+      "checkedAt": "2026-12-03T07:32:10.566Z",
       "assessment": {
         "title": "DJ SIMON",
         "status": "review",
@@ -101,6 +101,23 @@
           "method": "image-ocr"
         },
         "excerpt": "WEDNESDAY, 6\"\n\nFRIDAY, 8\"\n\nDJ SIMON\n\nDJ SIMON\n\nLIVE EVENTS\n\nNew and classic charts\n\nNew and classic charts\n\nIN MARGH\n\nat4pm\n\nat4pm\n\nSUNDAY, 10\"\n\n& MONDAY, 11\"\n\nDJ MIKE\n\nSET at4pm\n\nSUNDAY, 17\"\n\nTUESDAY, 19\"\n\n& MONDAY, 18\"\n\nDJ MIKE at4 pm\n\nDJ MIKE\n\nVOLLGAS\n\nSETat4pm\n\nat9 pm\n\nSATURDAY, 23%\n\nSUNDAY, 24\"\n\n& MONDAY, 25\"\n\nDJ mine at 4 pm\n\nDOI\n\nMAS QUE NADA\n\nDJ MIKE\n\nIND\n\nIGGE!\n\nat9 pm\n\nSET at 4pm\n"
+      }
+    },
+    "20a91998a5f06bc8a4d7fe49e4d873cd9a16a47979654ccc4e42ee1c4e943e5c": {
+      "checkedAt": "2026-11-30T19:20:53.335Z",
+      "assessment": {
+        "title": "Annuncio da verificare",
+        "status": "review",
+        "reason": "unclear-event-title",
+        "venue": "K1",
+        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+        "evidence": {
+          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/396808163.jpg?width=1024",
+          "page": "https://k-1.bz/en/",
+          "sha256": "eea0d93f5960bec224ad63fe74c2be2f851a4916501e38899bac25df345f429e",
+          "method": "image-ocr"
+        },
+        "excerpt": "%\n\nll\n\nty\n\nff\n\nNN\n\nTerzo\n\n>\n\nu\n\nIN\n\n\\\n\nA\n\ny\n\n/\n\nu\n\nNa\n\nw\n\n\\\n\nP\n\n}\n\n- — a\n\n#\n"
       }
     },
     "29703a0513a20076705c295916f314597e943cc7b69103c63a5fa302426b5652": {
@@ -190,6 +207,11 @@
     }
   },
   "documents": {
+    "fc5d7467f7dddf3f99f455e6f34b6c47d86867544c3069c20b87e32c29f2b47e": {
+      "text": "Ss\n\n+ r i\n\nÈ\n\n«a\n\n_\n\n’F\n\n=\n\nI\n\nKu\n\n—n =\n\nAl\n\nwo\n\nWer\n\nZA\n\nEr.\n\nTrireing g;\n\nry\n",
+      "method": "image-ocr",
+      "checkedAt": "2026-12-03T07:32:11.877Z"
+    },
     "eea0d93f5960bec224ad63fe74c2be2f851a4916501e38899bac25df345f429e": {
       "text": "%\n\nll\n\nty\n\nff\n\nNN\n\nTerzo\n\n>\n\nu\n\nIN\n\n\\\n\nA\n\ny\n\n/\n\nu\n\nNa\n\nw\n\n\\\n\nP\n\n}\n\n- — a\n\n#\n",
       "method": "image-ocr",

@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-03",
   "events": [
     {
       "id": "auto-2025-12-04-season-opening",
@@ -2673,6 +2673,41 @@
       }
     },
     {
+      "id": "auto-k1-instagram-2027-01-02-nikolaus-day-party-with-dj-dkey",
+      "title": "Nikolaus Day Party with DJ DKEY",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dateLabel": "02",
+      "monthLabel": "GEN",
+      "year": "2027",
+      "categories": [
+        "apres"
+      ],
+      "tags": [
+        "DJ",
+        "Live music",
+        "Après-ski"
+      ],
+      "summary": "It’s K1 Christmas season, friendzzzz…!! 🎄🔥 December is packed: day parties in the snow, special acts and the coolest people – from the slopes to K1! 😎 Here’s what’s coming up… 🎅 Nikolaus Day Party with DJ DKEY ☀️ Après Ski Day Party…",
+      "place": "K1 · Riscone / Reischach, Brunico / Bruneck",
+      "venue": "K1",
+      "source": "https://www.instagram.com/reel/DgcJNvboWzK/",
+      "social": "https://www.instagram.com/k1.kronplatz/",
+      "socialSourceId": "k1-instagram",
+      "provenance": [
+        {
+          "url": "https://www.instagram.com/reel/DgcJNvboWzK/",
+          "author": "k1.kronplatz",
+          "ownerId": "5849734189",
+          "publishedAt": "2026-12-02T08:39:49.000000Z",
+          "caption": "It’s K1 Christmas season, friendzzzz…!! 🎄🔥\n\nDecember is packed:\nday parties in the snow, special acts and the coolest people – from the slopes to K1! 😎\n\nHere’s what’s coming up…\n🎅 Nikolaus Day Party with DJ DKEY\n☀️ Après Ski Day Party with the WAMBO DJs\n🎁 X-Mas Party & Stefansball\n🎆 Silvester Open Air\n🎻 ANDREA CASTA live on 02.01.\n\nPlus lots of day parties with Albi DJ in between – and many more specials to come…! 🎧 This season is going to be siiiiick!\n\nSwipe through, save the dates & tag your crew! 👉❤️\n\n#k1 #k1_reischach #december #christmasseason #upcomingevents"
+        }
+      ],
+      "map": "https://www.google.com/maps/search/?api=1&query=K1%20%C2%B7%20Riscone%20%2F%20Reischach%2C%20Brunico%20%2F%20Bruneck",
+      "accent": "#00bfa6",
+      "featured": false
+    },
+    {
       "id": "auto-2027-01-09-dj-armino-live",
       "venue": "Ausser Schwemmalm",
       "title": "DJ Armino LIVE",
@@ -3130,7 +3165,7 @@
       }
     }
   ],
-  "lastWebCheckAt": "2026-11-30T19:20:53.724Z",
-  "lastModified": "2026-11-19",
-  "lastScheduledCheckDate": "2026-11-30"
+  "lastWebCheckAt": "2026-12-03T07:32:14.233Z",
+  "lastModified": "2026-12-03",
+  "lastScheduledCheckDate": "2026-12-03"
 }

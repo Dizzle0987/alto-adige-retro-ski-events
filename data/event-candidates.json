@@ -1,11 +1,11 @@
 {
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-03",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 42,
-    "published": 0,
+    "candidates": 45,
+    "published": 1,
     "updated": 0,
     "pruned": 0
   },
@@ -235,12 +235,12 @@
           "venue": "K1",
           "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
           "evidence": {
-            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/396808163.jpg?width=1024",
+            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397069970.jpg?width=1024",
             "page": "https://k-1.bz/en/",
-            "sha256": "eea0d93f5960bec224ad63fe74c2be2f851a4916501e38899bac25df345f429e",
+            "sha256": "fc5d7467f7dddf3f99f455e6f34b6c47d86867544c3069c20b87e32c29f2b47e",
             "method": "image-ocr"
           },
-          "excerpt": "%\n\nll\n\nty\n\nff\n\nNN\n\nTerzo\n\n>\n\nu\n\nIN\n\n\\\n\nA\n\ny\n\n/\n\nu\n\nNa\n\nw\n\n\\\n\nP\n\n}\n\n- — a\n\n#\n"
+          "excerpt": "Ss\n\n+ r i\n\nÈ\n\n«a\n\n_\n\n’F\n\n=\n\nI\n\nKu\n\n—n =\n\nAl\n\nwo\n\nWer\n\nZA\n\nEr.\n\nTrireing g;\n\nry\n"
         }
       ],
       "media": [
@@ -365,7 +365,7 @@
       "kind": "web",
       "url": "https://www.comune.valleaurina.bz.it/it/Vivere_il_comune/Eventi/Sfilata_dei_Krampus",
       "status": "unavailable",
-      "error": "HTTP 500"
+      "error": "fetch failed"
     },
     {
       "id": "luislkeller-gardena",
@@ -451,7 +451,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -531,7 +532,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -640,15 +642,18 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -1922,6 +1927,85 @@
       "publishedAt": "2026-11-26T12:26:26.000000Z",
       "excerpt": "We’re sooo excited for the new season with you! 🥹🥹\n\nWho’s coming back and where are you from? Drop it in the comments! 🤪👏🤩🥳 \n\n#k1_reischach #k1 #kronplatz #apresski #reischach",
       "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DgXbDYEIDFJ/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-11-30T12:39:36.000000Z",
+        "caption": "This weekend at K1 🔥\n\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟎𝟒.𝟏𝟐. | 𝐅𝐋𝐀𝐒𝐇𝐁𝐀𝐂𝐊 𝐅𝐑𝐈𝐃𝐀𝐘 📼\nIndoor from 7 p.m. w/ DJ Juli\n\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟎𝟓.𝟏𝟐. | 𝐍𝐈𝐊𝐎𝐋𝐀𝐔𝐒 𝐏𝐀𝐑𝐓𝐘 🎅\n☀️ Day Party Open Air w/ DJ DKEY\n🌙 Indoor from 7 p.m. w/ DJ Double Dee\n\nAnd now we’re open every day from 8 a.m. to 10 p.m.! ⛷️\n\nSee ya! 😎❤️\n\n#k1 #k1_reischach #apresski #dayparty #openair"
+      },
+      "url": "https://www.instagram.com/reel/DgXbDYEIDFJ/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "multiple-dates",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "multiple-dates"
+      },
+      "id": "k1-instagram-widget-397069971",
+      "publishedAt": "2026-11-30T12:39:36.000000Z",
+      "excerpt": "This weekend at K1 🔥\n\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟎𝟒.𝟏𝟐. | 𝐅𝐋𝐀𝐒𝐇𝐁𝐀𝐂𝐊 𝐅𝐑𝐈𝐃𝐀𝐘 📼\nIndoor from 7 p.m. w/ DJ Juli\n\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟎𝟓.𝟏𝟐. | 𝐍𝐈𝐊𝐎𝐋𝐀𝐔𝐒 𝐏𝐀𝐑𝐓𝐘 🎅\n☀️ Day Party Open Air w/ DJ DKEY\n🌙 Indoor from 7 p.m. w/ DJ Double Dee\n\nAnd now we’re open every day from 8 a.m. to 10 p.m.! ⛷️\n\nSee ya! 😎❤️\n\n#k1 #k1_reischach #apresski #dayparty #openair",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/p/DgX-fWWiPjH/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-11-30T17:47:53.000000Z",
+        "caption": "What a weekend!! 🔥❄️\n\nThe (Après) Ski season is officially ON, and you made the start unforgettable! 🥹🎿 Thank you to everyone who came, to DJ Ivan Fillini, DJ Juli, DJ Hufe & ALBI DJ and to our whole K1 crew! ❤️\nFind yourself & tag your friends! 📸👇\nSee ya this weekend! 😎\n\n#k1 #k1_reischach #recap #kronplatzopening #thankyou"
+      },
+      "url": "https://www.instagram.com/p/DgX-fWWiPjH/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "retrospective",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "retrospective"
+      },
+      "id": "k1-instagram-widget-397069970",
+      "publishedAt": "2026-11-30T17:47:53.000000Z",
+      "excerpt": "What a weekend!! 🔥❄️\n\nThe (Après) Ski season is officially ON, and you made the start unforgettable! 🥹🎿 Thank you to everyone who came, to DJ Ivan Fillini, DJ Juli, DJ Hufe & ALBI DJ and to our whole K1 crew! ❤️\nFind yourself & tag your friends! 📸👇\nSee ya this weekend! 😎\n\n#k1 #k1_reischach #recap #kronplatzopening #thankyou",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DgcJNvboWzK/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-02T08:39:49.000000Z",
+        "caption": "It’s K1 Christmas season, friendzzzz…!! 🎄🔥\n\nDecember is packed:\nday parties in the snow, special acts and the coolest people – from the slopes to K1! 😎\n\nHere’s what’s coming up…\n🎅 Nikolaus Day Party with DJ DKEY\n☀️ Après Ski Day Party with the WAMBO DJs\n🎁 X-Mas Party & Stefansball\n🎆 Silvester Open Air\n🎻 ANDREA CASTA live on 02.01.\n\nPlus lots of day parties with Albi DJ in between – and many more specials to come…! 🎧 This season is going to be siiiiick!\n\nSwipe through, save the dates & tag your crew! 👉❤️\n\n#k1 #k1_reischach #december #christmasseason #upcomingevents"
+      },
+      "url": "https://www.instagram.com/reel/DgcJNvboWzK/",
+      "kind": "instagram",
+      "status": "confirmed",
+      "reason": "official-announcement",
+      "title": "Nikolaus Day Party with DJ DKEY",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+      "venue": "K1",
+      "dateEvidence": {
+        "status": "confirmed",
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "evidence": "02.01",
+        "inferredYear": true
+      },
+      "hours": null,
+      "excerpt": "It’s K1 Christmas season, friendzzzz…!! 🎄🔥\n\nDecember is packed:\nday parties in the snow, special acts and the coolest people – from the slopes to K1! 😎\n\nHere’s what’s coming up…\n🎅 Nikolaus Day Party with DJ DKEY\n☀️ Après Ski Day Party with the WAMBO DJs\n🎁 X-Mas Party & Stefansball\n🎆 Silvester Open Air\n🎻 ANDREA CASTA live on 02.01.\n\nPlus lots of day parties with Albi DJ in between – and many more specials to come…! 🎧 This season is going to be siiiiick!\n\nSwipe through, save the dates & tag your crew! 👉❤️\n\n#k1 #k1_reischach #december #christmasseason #upcomingevents",
+      "publishedAt": "2026-12-02T08:39:49.000000Z",
+      "id": "k1-instagram-widget-397163300",
+      "eventId": "auto-k1-instagram-2027-01-02-nikolaus-day-party-with-dj-dkey",
+      "published": true
     }
   ]
 }
