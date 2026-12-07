@@ -1,35 +1,6 @@
 {
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-07",
   "events": [
-    {
-      "id": "auto-2025-12-04-season-opening",
-      "title": "SEASON OPENING",
-      "websiteExtraction": "moritzino-calendar",
-      "start": "2025-12-04",
-      "end": "2025-12-04",
-      "dateLabel": "04",
-      "monthLabel": "DIC",
-      "year": "2025",
-      "categories": [
-        "apres"
-      ],
-      "tags": [
-        "Après-ski"
-      ],
-      "summary": "Evento sulla neve a Club Moritzino · Piz La Ila, Alta Badia, con programma e dettagli nella fonte ufficiale.",
-      "summaries": {
-        "it": "Appuntamento musicale e après-ski al Club Moritzino, in quota al Piz La Ila.",
-        "de": "Musik und Après-Ski im Club Moritzino am Piz La Ila.",
-        "en": "Music and après-ski at Club Moritzino on Piz La Ila."
-      },
-      "place": "Club Moritzino · Piz La Ila, Alta Badia",
-      "venue": "Club Moritzino",
-      "source": "https://clubmoritzino.it/en/event/season-opening/",
-      "social": "https://www.instagram.com/clubmoritzino/",
-      "map": "https://www.google.com/maps/search/?api=1&query=Club%20Moritzino%20%C2%B7%20Piz%20La%20Ila%2C%20Alta%20Badia",
-      "accent": "#ff4fa3",
-      "featured": false
-    },
     {
       "id": "auto-2026-01-01-apres-ski-club-moritzino",
       "title": "Après Ski @ Club Moritzino",
@@ -3165,7 +3136,7 @@
       }
     }
   ],
-  "lastWebCheckAt": "2026-12-03T07:32:14.233Z",
+  "lastWebCheckAt": "2026-12-07T19:43:48.529Z",
   "lastModified": "2026-12-03",
-  "lastScheduledCheckDate": "2026-12-03"
+  "lastScheduledCheckDate": "2026-12-07"
 }
