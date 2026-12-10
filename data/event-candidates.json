@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-09",
+  "lastChecked": "2026-12-10",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
@@ -251,7 +251,8 @@
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -364,7 +365,7 @@
       "kind": "web",
       "url": "https://www.comune.valleaurina.bz.it/it/Vivere_il_comune/Eventi/Sfilata_dei_Krampus",
       "status": "unavailable",
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     {
       "id": "luislkeller-gardena",
@@ -450,7 +451,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -530,7 +532,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -639,15 +642,18 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
