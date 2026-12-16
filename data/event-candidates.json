@@ -1,11 +1,11 @@
 {
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-16",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 45,
-    "published": 0,
+    "candidates": 51,
+    "published": 1,
     "updated": 0,
     "pruned": 0
   },
@@ -16,7 +16,7 @@
       "kind": "web",
       "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-eventi/o/sagre",
       "status": "checked",
-      "found": 0
+      "found": 1
     },
     {
       "id": "south-tyrol-winter-events",
@@ -187,16 +187,8 @@
       "name": "Club Moritzino Events",
       "kind": "web",
       "url": "https://clubmoritzino.it/en/events-in-alta-badia/",
-      "status": "checked",
-      "found": 0,
-      "coverage": "readable-events",
-      "extraction": {
-        "structured": 0,
-        "html": 82,
-        "review": 0
-      },
-      "needsReview": [],
-      "media": []
+      "status": "unavailable",
+      "error": "HTTP 403"
     },
     {
       "id": "gassl-events",
@@ -235,12 +227,12 @@
           "venue": "K1",
           "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
           "evidence": {
-            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397069970.jpg?width=1024",
+            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397525918.jpg?width=1024",
             "page": "https://k-1.bz/en/",
-            "sha256": "fc5d7467f7dddf3f99f455e6f34b6c47d86867544c3069c20b87e32c29f2b47e",
+            "sha256": "ea98be009a8340f75bef81da5b73840822287be3a97b648ea57214f19a5a0b92",
             "method": "image-ocr"
           },
-          "excerpt": "Ss\n\n+ r i\n\nÈ\n\n«a\n\n_\n\n’F\n\n=\n\nI\n\nKu\n\n—n =\n\nAl\n\nwo\n\nWer\n\nZA\n\nEr.\n\nTrireing g;\n\nry\n"
+          "excerpt": "he\n\nN\n\n&\n\n\\\n\nN\n\nIR\n\nI\\\n\ngii\n\nA 2%\n\nAR\n\nNa\n\nSÌ\n\n\\\n\niN\n\nÈ\n\nx‘\n\npr\n\n\\\n\nsn\n\n>=\n\nre\n\na\n\nSay\n\nER\n\nI\n\nNe\n"
         }
       ],
       "media": [
@@ -365,7 +357,7 @@
       "kind": "web",
       "url": "https://www.comune.valleaurina.bz.it/it/Vivere_il_comune/Eventi/Sfilata_dei_Krampus",
       "status": "unavailable",
-      "error": "fetch failed"
+      "error": "HTTP 429"
     },
     {
       "id": "luislkeller-gardena",
@@ -451,8 +443,7 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -532,8 +523,7 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -642,18 +632,15 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -1973,6 +1960,140 @@
       "publishedAt": "2026-11-30T17:47:53.000000Z",
       "excerpt": "What a weekend!! 🔥❄️\n\nThe (Après) Ski season is officially ON, and you made the start unforgettable! 🥹🎿 Thank you to everyone who came, to DJ Ivan Fillini, DJ Juli, DJ Hufe & ALBI DJ and to our whole K1 crew! ❤️\nFind yourself & tag your friends! 📸👇\nSee ya this weekend! 😎\n\n#k1 #k1_reischach #recap #kronplatzopening #thankyou",
       "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/Dgena19IDce/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-03T07:41:15.000000Z",
+        "caption": "Mountains, sunshine & the best après ski vibes at Kronplatz… 🎿☀️\nWho are you bringing this season? Tag them! 👇❤️\n\n📍 K1 Reischach | Kronplatz\n\n#k1 #k1_reischach #apresski #southtyrol #südtirol kronplatz dolomites"
+      },
+      "url": "https://www.instagram.com/reel/Dgena19IDce/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "missing-date",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "missing-date"
+      },
+      "id": "k1-instagram-widget-397525927",
+      "publishedAt": "2026-12-03T07:41:15.000000Z",
+      "excerpt": "Mountains, sunshine & the best après ski vibes at Kronplatz… 🎿☀️\nWho are you bringing this season? Tag them! 👇❤️\n\n📍 K1 Reischach | Kronplatz\n\n#k1 #k1_reischach #apresski #southtyrol #südtirol kronplatz dolomites",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DgpHsWWIEnR/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-07T09:36:55.000000Z",
+        "caption": "This weekend at K1 🔥\n\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟏𝟏.𝟏𝟐. | 𝐓𝐇𝐄 𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐂𝐇𝐑𝐈𝐒𝐓𝐌𝐀𝐒 𝐂𝐎𝐌𝐏𝐀𝐍𝐘 𝐏𝐀𝐑𝐓𝐘 🎄\nFrom 7 p.m. indoors w/ DJ Hufe – bring your colleagues or your friends!\n\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟏𝟐.𝟏𝟐. | 𝐀𝐏𝐑È𝐒 𝐒𝐊𝐈 𝐃𝐀𝐘 𝐏𝐀𝐑𝐓𝐘 𝐎𝐏𝐄𝐍 𝐀𝐈𝐑 ☀️❄️\nw/ the WAMBO DJs\n\nSee ya! 😎❤️\n\n#k1 #k1_reischach #thisweekend #christmasparty #dayparty"
+      },
+      "url": "https://www.instagram.com/reel/DgpHsWWIEnR/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "multiple-dates",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "multiple-dates"
+      },
+      "id": "k1-instagram-widget-397525925",
+      "publishedAt": "2026-12-07T09:36:55.000000Z",
+      "excerpt": "This weekend at K1 🔥\n\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟏𝟏.𝟏𝟐. | 𝐓𝐇𝐄 𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐂𝐇𝐑𝐈𝐒𝐓𝐌𝐀𝐒 𝐂𝐎𝐌𝐏𝐀𝐍𝐘 𝐏𝐀𝐑𝐓𝐘 🎄\nFrom 7 p.m. indoors w/ DJ Hufe – bring your colleagues or your friends!\n\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟏𝟐.𝟏𝟐. | 𝐀𝐏𝐑È𝐒 𝐒𝐊𝐈 𝐃𝐀𝐘 𝐏𝐀𝐑𝐓𝐘 𝐎𝐏𝐄𝐍 𝐀𝐈𝐑 ☀️❄️\nw/ the WAMBO DJs\n\nSee ya! 😎❤️\n\n#k1 #k1_reischach #thisweekend #christmasparty #dayparty",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/p/Dgp_9l1iCEF/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-07T17:47:05.000000Z",
+        "caption": "What a weekend!! 🔥🎅\n\nFrom Flashback Friday with DJ Juli to the Nikolaus Night with DJ Double Dee: you brought the vibes, we brought the beats! 🎧❤️ Thanks to everyone who partied with us!\n\nFind yourself & tag your crew! 📸👇\n\n#k1 #k1_reischach #recap #flashbackfriday #nikolaus"
+      },
+      "url": "https://www.instagram.com/p/Dgp_9l1iCEF/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "retrospective",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "retrospective"
+      },
+      "id": "k1-instagram-widget-397525918",
+      "publishedAt": "2026-12-07T17:47:05.000000Z",
+      "excerpt": "What a weekend!! 🔥🎅\n\nFrom Flashback Friday with DJ Juli to the Nikolaus Night with DJ Double Dee: you brought the vibes, we brought the beats! 🎧❤️ Thanks to everyone who partied with us!\n\nFind yourself & tag your crew! 📸👇\n\n#k1 #k1_reischach #recap #flashbackfriday #nikolaus",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DgutCA7Ia1U/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-09T13:38:58.000000Z",
+        "caption": "Christmas season is near friendssss - come by and party with us🤪🥳🎅🤶🔥🎄\n\n#k1 #k1_reischach #kronplatz #apresski #christmas"
+      },
+      "url": "https://www.instagram.com/reel/DgutCA7Ia1U/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "missing-date",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "missing-date"
+      },
+      "id": "k1-instagram-widget-397525914",
+      "publishedAt": "2026-12-09T13:38:58.000000Z",
+      "excerpt": "Christmas season is near friendssss - come by and party with us🤪🥳🎅🤶🔥🎄\n\n#k1 #k1_reischach #kronplatz #apresski #christmas",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/Dg7RLsfoHRW/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-14T10:45:38.000000Z",
+        "caption": "This weekend at K1 🔥\n\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟏𝟖.𝟏𝟐. | 𝐀𝐏𝐑È𝐒 𝐒𝐊𝐈 𝐘𝐎𝐔 𝐋𝐀𝐓𝐄𝐑 𝐀𝐓 𝐊𝟏 😎\nFrom 7 p.m. indoors w/ DJ Juli\n\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟏𝟗.𝟏𝟐. | 𝐅𝐑𝐎𝐌 𝐓𝐇𝐄 𝐒𝐋𝐎𝐏𝐄𝐒 𝐓𝐎 𝐀𝐏𝐑È𝐒 𝐒𝐊𝐈 ⛷️\n☀️ Afternoon Day Party w/ Albi DJ\n🌙 From 7 p.m. indoors w/ DJ Double Dee\n\nSki you later? Nah – Après Ski you later! 😜❤️\n\n#k1 #k1_reischach #thisweekend #apresski #dayparty kronplatz k1gibslaoans"
+      },
+      "url": "https://www.instagram.com/reel/Dg7RLsfoHRW/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "multiple-dates",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "multiple-dates"
+      },
+      "id": "k1-instagram-widget-397582816",
+      "publishedAt": "2026-12-14T10:45:38.000000Z",
+      "excerpt": "This weekend at K1 🔥\n\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟏𝟖.𝟏𝟐. | 𝐀𝐏𝐑È𝐒 𝐒𝐊𝐈 𝐘𝐎𝐔 𝐋𝐀𝐓𝐄𝐑 𝐀𝐓 𝐊𝟏 😎\nFrom 7 p.m. indoors w/ DJ Juli\n\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟏𝟗.𝟏𝟐. | 𝐅𝐑𝐎𝐌 𝐓𝐇𝐄 𝐒𝐋𝐎𝐏𝐄𝐒 𝐓𝐎 𝐀𝐏𝐑È𝐒 𝐒𝐊𝐈 ⛷️\n☀️ Afternoon Day Party w/ Albi DJ\n🌙 From 7 p.m. indoors w/ DJ Double Dee\n\nSki you later? Nah – Après Ski you later! 😜❤️\n\n#k1 #k1_reischach #thisweekend #apresski #dayparty kronplatz k1gibslaoans",
+      "published": false
+    },
+    {
+      "id": "south-tyrol-events-2026-12-18-retro-party-presso-gli-impianti-di-risalita-braies",
+      "kind": "web",
+      "title": "Retro Party presso gli impianti di risalita Braies",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "location": "Braies · Braies di Fuori 86/C",
+      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.C05E6CB4E5DE44B7B85EAB4CD303AC95.retro-party-presso-gli-impianti-di-risalita-braies.braies",
+      "sourceId": "south-tyrol-events",
+      "sourceName": "Südtirol / Alto Adige Events",
+      "titles": {
+        "it": "Retro Party presso gli impianti di risalita Braies",
+        "de": "Retro Party bei den Pragser Skiliften",
+        "en": "Retro Party at the Pragser Ski Lifts"
+      },
+      "excerpt": "Dal 1966 gli impianti di risalita della valle sono parte integrante dell'inverno a Braies. Ciò che è iniziato con le prime installazioni si è sviluppato nel corso di sei decenni in un luogo d'incontro molto apprezzato per gli amanti degli sport invernali, le famiglie, i circoli e i residenti locali. Nel 2026 gli impianti di risalita della valle celebrano il loro 60° anniversario. Un'occasione per guardare indietro: ai traguardi importanti, ai momenti speciali e alle persone che hanno plasmato la",
+      "eventId": "auto-2026-12-18-retro-party-presso-gli-impianti-di-risalita-braies",
+      "published": true
     },
     {
       "sourceId": "k1-instagram",

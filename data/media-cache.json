@@ -1,6 +1,23 @@
 {
   "version": 1,
   "entries": {
+    "ad176753916cd5751cafb86cae706fab535d2224f6535abf2c4e6ff8d6a66556": {
+      "checkedAt": "2026-12-16T17:19:27.165Z",
+      "assessment": {
+        "title": "Annuncio da verificare",
+        "status": "review",
+        "reason": "unclear-event-title",
+        "venue": "K1",
+        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+        "evidence": {
+          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397525918.jpg?width=1024",
+          "page": "https://k-1.bz/en/",
+          "sha256": "ea98be009a8340f75bef81da5b73840822287be3a97b648ea57214f19a5a0b92",
+          "method": "image-ocr"
+        },
+        "excerpt": "he\n\nN\n\n&\n\n\\\n\nN\n\nIR\n\nI\\\n\ngii\n\nA 2%\n\nAR\n\nNa\n\nSÌ\n\n\\\n\niN\n\nÈ\n\nx‘\n\npr\n\n\\\n\nsn\n\n>=\n\nre\n\na\n\nSay\n\nER\n\nI\n\nNe\n"
+      }
+    },
     "e86ffb30ceabd59f46740562fba32ff8f149cca03be9aba8ecc736190ecd9fda": {
       "checkedAt": "2026-12-10T22:53:52.203Z",
       "assessment": {
@@ -207,6 +224,11 @@
     }
   },
   "documents": {
+    "ea98be009a8340f75bef81da5b73840822287be3a97b648ea57214f19a5a0b92": {
+      "text": "he\n\nN\n\n&\n\n\\\n\nN\n\nIR\n\nI\\\n\ngii\n\nA 2%\n\nAR\n\nNa\n\nSÌ\n\n\\\n\niN\n\nÈ\n\nx‘\n\npr\n\n\\\n\nsn\n\n>=\n\nre\n\na\n\nSay\n\nER\n\nI\n\nNe\n",
+      "method": "image-ocr",
+      "checkedAt": "2026-12-16T17:19:27.165Z"
+    },
     "fc5d7467f7dddf3f99f455e6f34b6c47d86867544c3069c20b87e32c29f2b47e": {
       "text": "Ss\n\n+ r i\n\nÈ\n\n«a\n\n_\n\n’F\n\n=\n\nI\n\nKu\n\n—n =\n\nAl\n\nwo\n\nWer\n\nZA\n\nEr.\n\nTrireing g;\n\nry\n",
       "method": "image-ocr",
