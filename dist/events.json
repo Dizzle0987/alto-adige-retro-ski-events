@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-21",
   "events": [
     {
       "id": "auto-2026-01-01-apres-ski-club-moritzino",
@@ -2611,6 +2611,34 @@
       "featured": false
     },
     {
+      "id": "auto-2026-12-31-festa-di-capodanno-rewind-music-festival-winter-edition",
+      "title": "Festa di Capodanno \"Rewind Music Festival - Winter Edition\"",
+      "titles": {
+        "it": "Festa di Capodanno \"Rewind Music Festival - Winter Edition\"",
+        "de": "Silvesterparty \"Rewind Music Festival - Winter Edition\"",
+        "en": "New Year's Party \"Rewind Music Festival - Winter Edition\""
+      },
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "dateLabel": "31–01",
+      "monthLabel": "DIC/GEN",
+      "year": "2026/27",
+      "categories": [
+        "apres"
+      ],
+      "tags": [
+        "DJ",
+        "Après-ski"
+      ],
+      "summary": "A Capodanno Piazza Municipio a Laives si trasforma in un grande palcoscenico all'aperto per la notte più magica dell'anno. Accompagnati dalle più grandi hit degli anni '70, '80 e '90, si rivive il passato e si brinda insieme al futuro.…",
+      "place": "Bolzano · Via Orazio 59 · Laives",
+      "source": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.1BC5E33B5D0649C4904041A15E237607.rewind-music-festival---winter-edition.laives",
+      "social": null,
+      "map": "https://www.google.com/maps/search/?api=1&query=Bolzano%20%C2%B7%20Via%20Orazio%2059%20%C2%B7%20Laives",
+      "accent": "#b0ef43",
+      "featured": false
+    },
+    {
       "id": "auto-2027-01-01-party-di-capodanno-a-terento",
       "title": "Party di capodanno a Terento",
       "titles": {
@@ -3166,7 +3194,7 @@
       }
     }
   ],
-  "lastWebCheckAt": "2026-12-17T13:14:07.476Z",
-  "lastModified": "2026-12-16",
-  "lastScheduledCheckDate": "2026-12-17"
+  "lastWebCheckAt": "2026-12-21T15:31:43.000Z",
+  "lastModified": "2026-12-21",
+  "lastScheduledCheckDate": "2026-12-21"
 }

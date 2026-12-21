@@ -1,11 +1,11 @@
 {
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-21",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 52,
-    "published": 0,
+    "candidates": 53,
+    "published": 1,
     "updated": 0,
     "pruned": 0
   },
@@ -16,7 +16,7 @@
       "kind": "web",
       "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-eventi/o/sagre",
       "status": "checked",
-      "found": 0
+      "found": 1
     },
     {
       "id": "south-tyrol-winter-events",
@@ -79,8 +79,8 @@
       "name": "Watles Day of Nostalgia",
       "kind": "web",
       "url": "https://www.watles.net/it/sci-e-montagna-d-avventura-watles/info-servizio/eventi/rid-B6EF3B88C11646D3B97FE55653629FDF-e-gara-della-nostalgia.html",
-      "status": "unavailable",
-      "error": "fetch failed"
+      "status": "checked",
+      "found": 0
     },
     {
       "id": "kronplatz-events",
@@ -187,8 +187,16 @@
       "name": "Club Moritzino Events",
       "kind": "web",
       "url": "https://clubmoritzino.it/en/events-in-alta-badia/",
-      "status": "unavailable",
-      "error": "HTTP 403"
+      "status": "checked",
+      "found": 0,
+      "coverage": "readable-events",
+      "extraction": {
+        "structured": 0,
+        "html": 82,
+        "review": 0
+      },
+      "needsReview": [],
+      "media": []
     },
     {
       "id": "gassl-events",
@@ -257,8 +265,7 @@
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         },
         {
           "kind": "image",
@@ -375,7 +382,7 @@
       "kind": "web",
       "url": "https://www.comune.valleaurina.bz.it/it/Vivere_il_comune/Eventi/Sfilata_dei_Krampus",
       "status": "unavailable",
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     {
       "id": "luislkeller-gardena",
@@ -461,7 +468,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -541,7 +549,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -650,15 +659,18 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -2139,6 +2151,25 @@
       "publishedAt": "2026-12-16T11:22:14.000000Z",
       "excerpt": "Already looking forward to the weekend… 👀🔥\n\nDay party in the sun, night party on the dancefloor. You only need one plan this weekend! ☀️🌙\n\n🗓 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟏𝟖.𝟏𝟐. | Après Ski You Later K1\n🌙 From 7 p.m. indoors w/ DJ Juli\n\n🗓 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟏𝟗.𝟏𝟐. | From the Slopes to Après Ski\n☀️ Day Party in the afternoon w/ Albi DJ\n🌙 From 7 p.m. indoors w/ DJ Double Dee\n\nWho’s counting down with us? 🙋‍♀️🙋‍♂️❤️\n\n#k1 #k1_reischach #weekendvibes #dayandnight #apresski",
       "published": false
+    },
+    {
+      "id": "south-tyrol-events-2026-12-31-festa-di-capodanno-rewind-music-festival-winter-edition",
+      "kind": "web",
+      "title": "Festa di Capodanno \"Rewind Music Festival - Winter Edition\"",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "location": "Bolzano · Via Orazio 59 · Laives",
+      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.1BC5E33B5D0649C4904041A15E237607.rewind-music-festival---winter-edition.laives",
+      "sourceId": "south-tyrol-events",
+      "sourceName": "Südtirol / Alto Adige Events",
+      "titles": {
+        "it": "Festa di Capodanno \"Rewind Music Festival - Winter Edition\"",
+        "de": "Silvesterparty \"Rewind Music Festival - Winter Edition\"",
+        "en": "New Year's Party \"Rewind Music Festival - Winter Edition\""
+      },
+      "excerpt": "A Capodanno Piazza Municipio a Laives si trasforma in un grande palcoscenico all'aperto per la notte più magica dell'anno. Accompagnati dalle più grandi hit degli anni '70, '80 e '90, si rivive il passato e si brinda insieme al futuro. Con ingresso gratuito, i visitatori possono aspettarsi un programma variegato con i Cheap Blended, che insieme a special guests assicurano la migliore musica dal vivo. Successivamente prende le redini 80 Special con vocalist, DJ e ballerini. Allo scoccare della me",
+      "eventId": "auto-2026-12-31-festa-di-capodanno-rewind-music-festival-winter-edition",
+      "published": true
     },
     {
       "sourceId": "k1-instagram",
