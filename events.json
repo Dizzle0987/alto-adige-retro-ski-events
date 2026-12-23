@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-21",
+  "lastChecked": "2026-12-23",
   "events": [
     {
       "id": "auto-2026-01-01-apres-ski-club-moritzino",
@@ -2639,6 +2639,34 @@
       "featured": false
     },
     {
+      "id": "auto-2026-12-31-studio-laurin-new-year-s-party",
+      "title": "Studio Laurin New Year's Party",
+      "titles": {
+        "it": "Studio Laurin New Year's Party",
+        "de": "Studio Laurin New Year's Party",
+        "en": "Studio Laurin New Year's Party"
+      },
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dateLabel": "31",
+      "monthLabel": "DIC",
+      "year": "2026",
+      "categories": [
+        "apres"
+      ],
+      "tags": [
+        "DJ",
+        "Après-ski"
+      ],
+      "summary": "Per la notte di San Silvestro il Laurin Bar & Bistro propone una festa dedicata all'età d'oro della disco music, per dare il benvenuto al 2027. La musica è a cura di DJ ICTUS. L'esperienza Studio Laurin è disponibile per tavoli da 2 a 4…",
+      "place": "Bolzano · via Laurin 4",
+      "source": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.A1C5D1D2D38D4B8F95221A089495B512.studio-laurin-new-year-s-party.bolzano-centro",
+      "social": null,
+      "map": "https://www.google.com/maps/search/?api=1&query=Bolzano%20%C2%B7%20via%20Laurin%204",
+      "accent": "#f5ec35",
+      "featured": false
+    },
+    {
       "id": "auto-2027-01-01-party-di-capodanno-a-terento",
       "title": "Party di capodanno a Terento",
       "titles": {
@@ -3092,7 +3120,12 @@
       "social": "https://www.instagram.com/dolomitesvalgardena/",
       "map": "https://www.google.com/maps/search/?api=1&query=Ciampinoi+Selva+Val+Gardena",
       "accent": "#b0ef43",
-      "featured": false
+      "featured": false,
+      "titles": {
+        "it": "VAL GARDENA WINTER FINALS",
+        "de": "VAL GARDENA WINTER FINALS",
+        "en": "WINTER FINALS"
+      }
     },
     {
       "id": "auto-2027-03-29-schwemmalm-open-air",
@@ -3194,7 +3227,7 @@
       }
     }
   ],
-  "lastWebCheckAt": "2026-12-21T15:31:43.000Z",
-  "lastModified": "2026-12-21",
-  "lastScheduledCheckDate": "2026-12-21"
+  "lastWebCheckAt": "2026-12-23T13:55:35.105Z",
+  "lastModified": "2026-12-23",
+  "lastScheduledCheckDate": "2026-12-23"
 }
