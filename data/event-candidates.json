@@ -1,10 +1,10 @@
 {
-  "lastChecked": "2026-12-21",
+  "lastChecked": "2026-12-23",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 53,
+    "candidates": 55,
     "published": 1,
     "updated": 0,
     "pruned": 0
@@ -79,8 +79,8 @@
       "name": "Watles Day of Nostalgia",
       "kind": "web",
       "url": "https://www.watles.net/it/sci-e-montagna-d-avventura-watles/info-servizio/eventi/rid-B6EF3B88C11646D3B97FE55653629FDF-e-gara-della-nostalgia.html",
-      "status": "checked",
-      "found": 0
+      "status": "unavailable",
+      "error": "HTTP 406"
     },
     {
       "id": "kronplatz-events",
@@ -225,7 +225,7 @@
       "extraction": {
         "structured": 0,
         "html": 0,
-        "review": 2
+        "review": 1
       },
       "needsReview": [
         {
@@ -241,20 +241,6 @@
             "method": "image-ocr"
           },
           "excerpt": "m ~—\n\neu\n\n+\n\n=\n\nMo de\n\nei.\n\n”\n\n4\n\nil\n\na\n\nEx\n\nTR\n\n2\n\nJ\n\nAd ce\n\n\\\n\nN\n\noh\n\nfi\n"
-        },
-        {
-          "title": "Annuncio da verificare",
-          "status": "review",
-          "reason": "unclear-event-title",
-          "venue": "K1",
-          "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
-          "evidence": {
-            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397525918.jpg?width=1024",
-            "page": "https://k-1.bz/en/",
-            "sha256": "ea98be009a8340f75bef81da5b73840822287be3a97b648ea57214f19a5a0b92",
-            "method": "image-ocr"
-          },
-          "excerpt": "he\n\nN\n\n&\n\n\\\n\nN\n\nIR\n\nI\\\n\ngii\n\nA 2%\n\nAR\n\nNa\n\nSÌ\n\n\\\n\niN\n\nÈ\n\nx‘\n\npr\n\n\\\n\nsn\n\n>=\n\nre\n\na\n\nSay\n\nER\n\nI\n\nNe\n"
         }
       ],
       "media": [
@@ -262,10 +248,6 @@
           "kind": "curator",
           "status": "checked",
           "received": 6
-        },
-        {
-          "kind": "image",
-          "status": "cached"
         },
         {
           "kind": "image",
@@ -382,7 +364,7 @@
       "kind": "web",
       "url": "https://www.comune.valleaurina.bz.it/it/Vivere_il_comune/Eventi/Sfilata_dei_Krampus",
       "status": "unavailable",
-      "error": "fetch failed"
+      "error": "HTTP 429"
     },
     {
       "id": "luislkeller-gardena",
@@ -468,8 +450,7 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -549,8 +530,7 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -659,18 +639,15 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -2153,22 +2130,68 @@
       "published": false
     },
     {
-      "id": "south-tyrol-events-2026-12-31-festa-di-capodanno-rewind-music-festival-winter-edition",
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DhNE8NeIC9r/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-21T08:44:48.000000Z",
+        "caption": "Out-of-office mode: fully activated 🎄😎\n\n4 days to go until Christmas… and the holiday spirit is already on the dancefloor! 🕺💃\n\nWant to celebrate your Christmas party with us too? Your team is welcome at K1! ❤️\n\n🎁 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟓.𝟏𝟐. | X-Mas Party w/ DJ Hufe\n🥨 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Day Party Open Air – X-Mas Edition & Stefansball\n\nTag your work crew! 👇\n\n#k1 #k1_reischach #christmasparty #officeparty #xmas"
+      },
+      "url": "https://www.instagram.com/reel/DhNE8NeIC9r/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "multiple-dates",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "multiple-dates"
+      },
+      "id": "k1-instagram-widget-397784915",
+      "publishedAt": "2026-12-21T08:44:48.000000Z",
+      "excerpt": "Out-of-office mode: fully activated 🎄😎\n\n4 days to go until Christmas… and the holiday spirit is already on the dancefloor! 🕺💃\n\nWant to celebrate your Christmas party with us too? Your team is welcome at K1! ❤️\n\n🎁 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟓.𝟏𝟐. | X-Mas Party w/ DJ Hufe\n🥨 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Day Party Open Air – X-Mas Edition & Stefansball\n\nTag your work crew! 👇\n\n#k1 #k1_reischach #christmasparty #officeparty #xmas",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DhQR1foozXz/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-22T14:34:42.000000Z",
+        "caption": "Christmas week at K1 is calling… 🎄📞\n\n⭐ 𝐖𝐞𝐝𝐧𝐞𝐬𝐝𝐚𝐲, 𝟐𝟑.𝟏𝟐. | 𝐂𝐇𝐑𝐈𝐒𝐓𝐌𝐀𝐒 𝐖𝐀𝐑𝐌-𝐔𝐏\nAprès Ski in the afternoon w/ DJ Juli\n\n🎁 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟓.𝟏𝟐. | 𝐗-𝐌𝐀𝐒 𝐏𝐀𝐑𝐓𝐘\nFrom 7 p.m. indoors w/ DJ Hufe\n\n☀️ 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | 𝐃𝐀𝐘 𝐏𝐀𝐑𝐓𝐘 𝐎𝐏𝐄𝐍 𝐀𝐈𝐑 – 𝐗-𝐌𝐀𝐒 𝐄𝐃𝐈𝐓𝐈𝐎𝐍\nFrom 3 p.m. w/ Albi DJ\n\n🥨 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | 𝐒𝐓𝐄𝐅𝐀𝐍𝐒𝐁𝐀𝐋𝐋\nFrom 7 p.m. indoors w/ DJ Double Dee – Dirndl & Lederhosen welcome!\n\nPresents unwrapped, dinner done… now it’s party time! 😎❤️\n\n#k1 #k1_reischach #christmasweek #xmasparty #stefansball"
+      },
+      "url": "https://www.instagram.com/reel/DhQR1foozXz/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "multiple-dates",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "multiple-dates"
+      },
+      "id": "k1-instagram-widget-397818880",
+      "publishedAt": "2026-12-22T14:34:42.000000Z",
+      "excerpt": "Christmas week at K1 is calling… 🎄📞\n\n⭐ 𝐖𝐞𝐝𝐧𝐞𝐬𝐝𝐚𝐲, 𝟐𝟑.𝟏𝟐. | 𝐂𝐇𝐑𝐈𝐒𝐓𝐌𝐀𝐒 𝐖𝐀𝐑𝐌-𝐔𝐏\nAprès Ski in the afternoon w/ DJ Juli\n\n🎁 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟓.𝟏𝟐. | 𝐗-𝐌𝐀𝐒 𝐏𝐀𝐑𝐓𝐘\nFrom 7 p.m. indoors w/ DJ Hufe\n\n☀️ 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | 𝐃𝐀𝐘 𝐏𝐀𝐑𝐓𝐘 𝐎𝐏𝐄𝐍 𝐀𝐈𝐑 – 𝐗-𝐌𝐀𝐒 𝐄𝐃𝐈𝐓𝐈𝐎𝐍\nFrom 3 p.m. w/ Albi DJ\n\n🥨 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | 𝐒𝐓𝐄𝐅𝐀𝐍𝐒𝐁𝐀𝐋𝐋\nFrom 7 p.m. indoors w/ DJ Double Dee – Dirndl & Lederhosen welcome!\n\nPresents unwrapped, dinner done… now it’s party time! 😎❤️\n\n#k1 #k1_reischach #christmasweek #xmasparty #stefansball",
+      "published": false
+    },
+    {
+      "id": "south-tyrol-events-2026-12-31-studio-laurin-new-year-s-party",
       "kind": "web",
-      "title": "Festa di Capodanno \"Rewind Music Festival - Winter Edition\"",
+      "title": "Studio Laurin New Year's Party",
       "start": "2026-12-31",
-      "end": "2027-01-01",
-      "location": "Bolzano · Via Orazio 59 · Laives",
-      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.1BC5E33B5D0649C4904041A15E237607.rewind-music-festival---winter-edition.laives",
+      "end": "2026-12-31",
+      "location": "Bolzano · via Laurin 4",
+      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.A1C5D1D2D38D4B8F95221A089495B512.studio-laurin-new-year-s-party.bolzano-centro",
       "sourceId": "south-tyrol-events",
       "sourceName": "Südtirol / Alto Adige Events",
       "titles": {
-        "it": "Festa di Capodanno \"Rewind Music Festival - Winter Edition\"",
-        "de": "Silvesterparty \"Rewind Music Festival - Winter Edition\"",
-        "en": "New Year's Party \"Rewind Music Festival - Winter Edition\""
+        "it": "Studio Laurin New Year's Party",
+        "de": "Studio Laurin New Year's Party",
+        "en": "Studio Laurin New Year's Party"
       },
-      "excerpt": "A Capodanno Piazza Municipio a Laives si trasforma in un grande palcoscenico all'aperto per la notte più magica dell'anno. Accompagnati dalle più grandi hit degli anni '70, '80 e '90, si rivive il passato e si brinda insieme al futuro. Con ingresso gratuito, i visitatori possono aspettarsi un programma variegato con i Cheap Blended, che insieme a special guests assicurano la migliore musica dal vivo. Successivamente prende le redini 80 Special con vocalist, DJ e ballerini. Allo scoccare della me",
-      "eventId": "auto-2026-12-31-festa-di-capodanno-rewind-music-festival-winter-edition",
+      "excerpt": "Per la notte di San Silvestro il Laurin Bar & Bistro propone una festa dedicata all'età d'oro della disco music, per dare il benvenuto al 2027. La musica è a cura di DJ ICTUS. L'esperienza Studio Laurin è disponibile per tavoli da 2 a 4 ospiti e include una bottiglia di champagne Laurent-Perrier, una selezione di stuzzichini e, come ogni anno, le tradizionali salsicce con lenticchie servite a mezzanotte. È possibile invitare altri ospiti con un costo aggiuntivo. Prezzi: Tavolo da 2 a 4 ospiti 19",
+      "eventId": "auto-2026-12-31-studio-laurin-new-year-s-party",
       "published": true
     },
     {
