@@ -1,11 +1,11 @@
 {
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2026-12-24",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 55,
-    "published": 1,
+    "candidates": 56,
+    "published": 0,
     "updated": 0,
     "pruned": 0
   },
@@ -16,7 +16,7 @@
       "kind": "web",
       "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-eventi/o/sagre",
       "status": "checked",
-      "found": 1
+      "found": 0
     },
     {
       "id": "south-tyrol-winter-events",
@@ -79,8 +79,8 @@
       "name": "Watles Day of Nostalgia",
       "kind": "web",
       "url": "https://www.watles.net/it/sci-e-montagna-d-avventura-watles/info-servizio/eventi/rid-B6EF3B88C11646D3B97FE55653629FDF-e-gara-della-nostalgia.html",
-      "status": "unavailable",
-      "error": "HTTP 406"
+      "status": "checked",
+      "found": 0
     },
     {
       "id": "kronplatz-events",
@@ -225,7 +225,7 @@
       "extraction": {
         "structured": 0,
         "html": 0,
-        "review": 1
+        "review": 2
       },
       "needsReview": [
         {
@@ -235,12 +235,26 @@
           "venue": "K1",
           "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
           "evidence": {
-            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397582817.jpg?width=1024",
+            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397852142.jpg?width=1024",
             "page": "https://k-1.bz/en/",
-            "sha256": "b48ea059ba2b138395d6eeae57c78c149c579fa743426b875856bb2d6810bb3b",
+            "sha256": "9cb3e405171fba73f5420a098261394f5c86eace8678cde87fb16c4b30740f0c",
             "method": "image-ocr"
           },
-          "excerpt": "m ~—\n\neu\n\n+\n\n=\n\nMo de\n\nei.\n\n”\n\n4\n\nil\n\na\n\nEx\n\nTR\n\n2\n\nJ\n\nAd ce\n\n\\\n\nN\n\noh\n\nfi\n"
+          "excerpt": "dei\n\nser —\n\nSs\n\nSA\n\nMd\n\n= \\\n\nx.\n\nE\n\ndè\n\nS\n\nIST La\n\nNi\n\niù\n\nWR\n\n|\n\n|\n\n~\n\nWe\n\nAN\n\nNy\n\niyi!\n\nRi\n\nIN\n\nN\n\nN\n\n4\n\nUN\n\nA\n\n\\\n\nv\n\n2\n\nWi\n\niH\n\n\\y UN\n\n\\\n\n©\n\nwi\n\nN\n\nA\n\na\n\nNi Zz\n\n> > |\n"
+        },
+        {
+          "title": "Annuncio da verificare",
+          "status": "review",
+          "reason": "unclear-event-title",
+          "venue": "K1",
+          "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+          "evidence": {
+            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397784914.jpg?width=1024",
+            "page": "https://k-1.bz/en/",
+            "sha256": "eb4cfeabffa77256bbd2686aeb8046a13f58c08fa43651ddebe95ef82730816d",
+            "method": "image-ocr"
+          },
+          "excerpt": "u\n\nAl\n\ndalia”\n\nfi\n\nMein\n\nNa\n\nSN\n\nPS\n\n\"i\n\n|\n\nMr\n\nER\n\nJ\n\nSj\n\n\\l\n\ndy\n"
         }
       ],
       "media": [
@@ -251,7 +265,13 @@
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
+        },
+        {
+          "kind": "image",
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -2156,6 +2176,29 @@
       "sourceId": "k1-instagram",
       "sourceName": "K1 Kronplatz",
       "evidence": {
+        "url": "https://www.instagram.com/p/DhNeKBCiGZR/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-21T12:24:20.000000Z",
+        "caption": "What a night!! 🎄✨\n\nA huge thank you for celebrating your Christmas party with us! 🙌 You brought the energy, the moves and the best holiday vibes. It was a pleasure to host you! ❤️\n\nMerry Christmas & see you on the dancefloor again soon! 🎅🕺\n\n#k1 #k1_reischach #zirkonzahn #christmasparty #thankyou"
+      },
+      "url": "https://www.instagram.com/p/DhNeKBCiGZR/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "missing-date",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "missing-date"
+      },
+      "id": "k1-instagram-widget-397784914",
+      "publishedAt": "2026-12-21T12:24:20.000000Z",
+      "excerpt": "What a night!! 🎄✨\n\nA huge thank you for celebrating your Christmas party with us! 🙌 You brought the energy, the moves and the best holiday vibes. It was a pleasure to host you! ❤️\n\nMerry Christmas & see you on the dancefloor again soon! 🎅🕺\n\n#k1 #k1_reischach #zirkonzahn #christmasparty #thankyou",
+      "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
         "url": "https://www.instagram.com/reel/DhQR1foozXz/",
         "author": "k1.kronplatz",
         "ownerId": "5849734189",
@@ -2176,23 +2219,30 @@
       "published": false
     },
     {
-      "id": "south-tyrol-events-2026-12-31-studio-laurin-new-year-s-party",
-      "kind": "web",
-      "title": "Studio Laurin New Year's Party",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "location": "Bolzano · via Laurin 4",
-      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.A1C5D1D2D38D4B8F95221A089495B512.studio-laurin-new-year-s-party.bolzano-centro",
-      "sourceId": "south-tyrol-events",
-      "sourceName": "Südtirol / Alto Adige Events",
-      "titles": {
-        "it": "Studio Laurin New Year's Party",
-        "de": "Studio Laurin New Year's Party",
-        "en": "Studio Laurin New Year's Party"
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/p/DhSMn3siNqR/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-23T08:27:20.000000Z",
+        "caption": "ready for today‘s christmas warm-up??🥳🤩✨🎄🤪🎅🤶🔥 \nAprés Ski daily from 11 a.m. | Indoor today from 7 p.m. until late 🔥\n\n#k1 #apresski #k1_reischach #warmup #christmas"
       },
-      "excerpt": "Per la notte di San Silvestro il Laurin Bar & Bistro propone una festa dedicata all'età d'oro della disco music, per dare il benvenuto al 2027. La musica è a cura di DJ ICTUS. L'esperienza Studio Laurin è disponibile per tavoli da 2 a 4 ospiti e include una bottiglia di champagne Laurent-Perrier, una selezione di stuzzichini e, come ogni anno, le tradizionali salsicce con lenticchie servite a mezzanotte. È possibile invitare altri ospiti con un costo aggiuntivo. Prezzi: Tavolo da 2 a 4 ospiti 19",
-      "eventId": "auto-2026-12-31-studio-laurin-new-year-s-party",
-      "published": true
+      "url": "https://www.instagram.com/p/DhSMn3siNqR/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "unclear-event-title",
+      "date": {
+        "status": "confirmed",
+        "start": "2026-12-23",
+        "end": "2026-12-23",
+        "evidence": "today",
+        "relative": true
+      },
+      "id": "k1-instagram-widget-397852142",
+      "publishedAt": "2026-12-23T08:27:20.000000Z",
+      "excerpt": "ready for today‘s christmas warm-up??🥳🤩✨🎄🤪🎅🤶🔥 \nAprés Ski daily from 11 a.m. | Indoor today from 7 p.m. until late 🔥\n\n#k1 #apresski #k1_reischach #warmup #christmas",
+      "published": false
     },
     {
       "sourceId": "k1-instagram",

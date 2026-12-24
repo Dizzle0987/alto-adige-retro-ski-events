@@ -1,6 +1,40 @@
 {
   "version": 1,
   "entries": {
+    "32268d706879c52ba2209a792ffa88308338ffab1ebe52e60c504b6a7a5f6f55": {
+      "checkedAt": "2026-12-24T14:01:30.537Z",
+      "assessment": {
+        "title": "Annuncio da verificare",
+        "status": "review",
+        "reason": "unclear-event-title",
+        "venue": "K1",
+        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+        "evidence": {
+          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397784914.jpg?width=1024",
+          "page": "https://k-1.bz/en/",
+          "sha256": "eb4cfeabffa77256bbd2686aeb8046a13f58c08fa43651ddebe95ef82730816d",
+          "method": "image-ocr"
+        },
+        "excerpt": "u\n\nAl\n\ndalia”\n\nfi\n\nMein\n\nNa\n\nSN\n\nPS\n\n\"i\n\n|\n\nMr\n\nER\n\nJ\n\nSj\n\n\\l\n\ndy\n"
+      }
+    },
+    "59d2c7b8300ab066a80e471cda6277928d7d6bc6f5d7bef2bd06cd6bd061bc17": {
+      "checkedAt": "2026-12-24T14:01:29.758Z",
+      "assessment": {
+        "title": "Annuncio da verificare",
+        "status": "review",
+        "reason": "unclear-event-title",
+        "venue": "K1",
+        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+        "evidence": {
+          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397852142.jpg?width=1024",
+          "page": "https://k-1.bz/en/",
+          "sha256": "9cb3e405171fba73f5420a098261394f5c86eace8678cde87fb16c4b30740f0c",
+          "method": "image-ocr"
+        },
+        "excerpt": "dei\n\nser —\n\nSs\n\nSA\n\nMd\n\n= \\\n\nx.\n\nE\n\ndè\n\nS\n\nIST La\n\nNi\n\niù\n\nWR\n\n|\n\n|\n\n~\n\nWe\n\nAN\n\nNy\n\niyi!\n\nRi\n\nIN\n\nN\n\nN\n\n4\n\nUN\n\nA\n\n\\\n\nv\n\n2\n\nWi\n\niH\n\n\\y UN\n\n\\\n\n©\n\nwi\n\nN\n\nA\n\na\n\nNi Zz\n\n> > |\n"
+      }
+    },
     "e86ffb30ceabd59f46740562fba32ff8f149cca03be9aba8ecc736190ecd9fda": {
       "checkedAt": "2026-12-21T15:31:42.883Z",
       "assessment": {
@@ -241,6 +275,16 @@
     }
   },
   "documents": {
+    "eb4cfeabffa77256bbd2686aeb8046a13f58c08fa43651ddebe95ef82730816d": {
+      "text": "u\n\nAl\n\ndalia”\n\nfi\n\nMein\n\nNa\n\nSN\n\nPS\n\n\"i\n\n|\n\nMr\n\nER\n\nJ\n\nSj\n\n\\l\n\ndy\n",
+      "method": "image-ocr",
+      "checkedAt": "2026-12-24T14:01:30.537Z"
+    },
+    "9cb3e405171fba73f5420a098261394f5c86eace8678cde87fb16c4b30740f0c": {
+      "text": "dei\n\nser —\n\nSs\n\nSA\n\nMd\n\n= \\\n\nx.\n\nE\n\ndè\n\nS\n\nIST La\n\nNi\n\niù\n\nWR\n\n|\n\n|\n\n~\n\nWe\n\nAN\n\nNy\n\niyi!\n\nRi\n\nIN\n\nN\n\nN\n\n4\n\nUN\n\nA\n\n\\\n\nv\n\n2\n\nWi\n\niH\n\n\\y UN\n\n\\\n\n©\n\nwi\n\nN\n\nA\n\na\n\nNi Zz\n\n> > |\n",
+      "method": "image-ocr",
+      "checkedAt": "2026-12-24T14:01:29.758Z"
+    },
     "b48ea059ba2b138395d6eeae57c78c149c579fa743426b875856bb2d6810bb3b": {
       "text": "m ~—\n\neu\n\n+\n\n=\n\nMo de\n\nei.\n\n”\n\n4\n\nil\n\na\n\nEx\n\nTR\n\n2\n\nJ\n\nAd ce\n\n\\\n\nN\n\noh\n\nfi\n",
       "method": "image-ocr",
