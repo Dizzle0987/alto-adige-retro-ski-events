@@ -1,11 +1,11 @@
 {
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-28",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 56,
-    "published": 0,
+    "candidates": 58,
+    "published": 1,
     "updated": 0,
     "pruned": 0
   },
@@ -16,7 +16,7 @@
       "kind": "web",
       "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-eventi/o/sagre",
       "status": "checked",
-      "found": 0
+      "found": 1
     },
     {
       "id": "south-tyrol-winter-events",
@@ -225,23 +225,9 @@
       "extraction": {
         "structured": 0,
         "html": 0,
-        "review": 2
+        "review": 1
       },
       "needsReview": [
-        {
-          "title": "Annuncio da verificare",
-          "status": "review",
-          "reason": "unclear-event-title",
-          "venue": "K1",
-          "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
-          "evidence": {
-            "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397852142.jpg?width=1024",
-            "page": "https://k-1.bz/en/",
-            "sha256": "9cb3e405171fba73f5420a098261394f5c86eace8678cde87fb16c4b30740f0c",
-            "method": "image-ocr"
-          },
-          "excerpt": "dei\n\nser —\n\nSs\n\nSA\n\nMd\n\n= \\\n\nx.\n\nE\n\ndè\n\nS\n\nIST La\n\nNi\n\niù\n\nWR\n\n|\n\n|\n\n~\n\nWe\n\nAN\n\nNy\n\niyi!\n\nRi\n\nIN\n\nN\n\nN\n\n4\n\nUN\n\nA\n\n\\\n\nv\n\n2\n\nWi\n\niH\n\n\\y UN\n\n\\\n\n©\n\nwi\n\nN\n\nA\n\na\n\nNi Zz\n\n> > |\n"
-        },
         {
           "title": "Annuncio da verificare",
           "status": "review",
@@ -265,13 +251,7 @@
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
-        },
-        {
-          "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -470,7 +450,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -550,7 +531,8 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -659,15 +641,18 @@
       "media": [
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
@@ -2243,6 +2228,48 @@
       "publishedAt": "2026-12-23T08:27:20.000000Z",
       "excerpt": "ready for today‘s christmas warm-up??🥳🤩✨🎄🤪🎅🤶🔥 \nAprés Ski daily from 11 a.m. | Indoor today from 7 p.m. until late 🔥\n\n#k1 #apresski #k1_reischach #warmup #christmas",
       "published": false
+    },
+    {
+      "sourceId": "k1-instagram",
+      "sourceName": "K1 Kronplatz",
+      "evidence": {
+        "url": "https://www.instagram.com/reel/DhU1RXzD2_P/",
+        "author": "k1.kronplatz",
+        "ownerId": "5849734189",
+        "publishedAt": "2026-12-24T09:01:41.000000Z",
+        "caption": "All we want for Christmas is… YOU on our dancefloor! 🎄🎤❤️\n\nThank you for an amazing start to the season, for every sing-along, every dance and all the good vibes. You make K1 what it is! 🥹✨\n\nMerry Christmas, friendssss! 🎅🎁\n\nAnd the party continues:\n🎁 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟓.𝟏𝟐. | X-Mas Party from 7 p.m. w/ DJ Hufe\n☀️ 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Day Party Open Air – X-Mas Edition w/ Albi DJ\n🥨 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Stefansball from 7 p.m. w/ DJ Double Dee\n\n#k1 #k1_reischach #merrychristmas #allIwantforchristmas #singalong"
+      },
+      "url": "https://www.instagram.com/reel/DhU1RXzD2_P/",
+      "kind": "instagram",
+      "status": "review",
+      "reason": "multiple-dates",
+      "dateEvidence": {
+        "status": "review",
+        "reason": "multiple-dates"
+      },
+      "id": "k1-instagram-widget-397882484",
+      "publishedAt": "2026-12-24T09:01:41.000000Z",
+      "excerpt": "All we want for Christmas is… YOU on our dancefloor! 🎄🎤❤️\n\nThank you for an amazing start to the season, for every sing-along, every dance and all the good vibes. You make K1 what it is! 🥹✨\n\nMerry Christmas, friendssss! 🎅🎁\n\nAnd the party continues:\n🎁 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟓.𝟏𝟐. | X-Mas Party from 7 p.m. w/ DJ Hufe\n☀️ 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Day Party Open Air – X-Mas Edition w/ Albi DJ\n🥨 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Stefansball from 7 p.m. w/ DJ Double Dee\n\n#k1 #k1_reischach #merrychristmas #allIwantforchristmas #singalong",
+      "published": false
+    },
+    {
+      "id": "south-tyrol-events-2026-12-29-party-con-vin-brule-a-lutago",
+      "kind": "web",
+      "title": "Party con vin brulé a Lutago",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "location": "Valle Aurina",
+      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.28554F7AC14E45008FA85FDDF8EF5AA3.party-con-vin-brule.valle-aurina",
+      "sourceId": "south-tyrol-events",
+      "sourceName": "Südtirol / Alto Adige Events",
+      "titles": {
+        "it": "Party con vin brulé a Lutago",
+        "de": "Glühweinparty in Luttach",
+        "en": "Mulled wine party in Luttach/Lutago"
+      },
+      "excerpt": "Programma: Fuoco da campo, pattinaggio su ghiaccio, curling su ghiaccio",
+      "eventId": "auto-2026-12-29-party-con-vin-brule-a-lutago",
+      "published": true
     },
     {
       "sourceId": "k1-instagram",

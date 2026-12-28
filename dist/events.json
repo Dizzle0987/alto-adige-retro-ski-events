@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-28",
   "events": [
     {
       "id": "auto-2026-01-01-apres-ski-club-moritzino",
@@ -2611,6 +2611,33 @@
       "featured": false
     },
     {
+      "id": "auto-2026-12-29-party-con-vin-brule-a-lutago",
+      "title": "Party con vin brulé a Lutago",
+      "titles": {
+        "it": "Party con vin brulé a Lutago",
+        "de": "Glühweinparty in Luttach",
+        "en": "Mulled wine party in Luttach/Lutago"
+      },
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dateLabel": "29",
+      "monthLabel": "DIC",
+      "year": "2026",
+      "categories": [
+        "apres"
+      ],
+      "tags": [
+        "Après-ski"
+      ],
+      "summary": "Programma: Fuoco da campo, pattinaggio su ghiaccio, curling su ghiaccio",
+      "place": "Valle Aurina",
+      "source": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.28554F7AC14E45008FA85FDDF8EF5AA3.party-con-vin-brule.valle-aurina",
+      "social": null,
+      "map": "https://www.google.com/maps/search/?api=1&query=Valle%20Aurina",
+      "accent": "#ff4fa3",
+      "featured": false
+    },
+    {
       "id": "auto-2026-12-31-festa-di-capodanno-rewind-music-festival-winter-edition",
       "title": "Festa di Capodanno \"Rewind Music Festival - Winter Edition\"",
       "titles": {
@@ -3227,7 +3254,7 @@
       }
     }
   ],
-  "lastWebCheckAt": "2026-12-24T14:01:32.170Z",
-  "lastModified": "2026-12-23",
-  "lastScheduledCheckDate": "2026-12-24"
+  "lastWebCheckAt": "2026-12-28T16:47:19.312Z",
+  "lastModified": "2026-12-28",
+  "lastScheduledCheckDate": "2026-12-28"
 }
