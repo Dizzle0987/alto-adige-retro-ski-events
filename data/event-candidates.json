@@ -1,11 +1,11 @@
 {
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-30",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
     "instagramStatus": "budget-unverified",
-    "candidates": 58,
-    "published": 1,
+    "candidates": 57,
+    "published": 0,
     "updated": 0,
     "pruned": 0
   },
@@ -16,7 +16,7 @@
       "kind": "web",
       "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-eventi/o/sagre",
       "status": "checked",
-      "found": 1
+      "found": 0
     },
     {
       "id": "south-tyrol-winter-events",
@@ -364,7 +364,7 @@
       "kind": "web",
       "url": "https://www.comune.valleaurina.bz.it/it/Vivere_il_comune/Eventi/Sfilata_dei_Krampus",
       "status": "unavailable",
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     {
       "id": "luislkeller-gardena",
@@ -450,8 +450,7 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -531,8 +530,7 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -641,18 +639,15 @@
       "media": [
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         },
         {
           "kind": "image",
-          "status": "read-for-review",
-          "method": "image-ocr"
+          "status": "cached"
         }
       ],
       "facebook": {
@@ -2251,25 +2246,6 @@
       "publishedAt": "2026-12-24T09:01:41.000000Z",
       "excerpt": "All we want for Christmas is… YOU on our dancefloor! 🎄🎤❤️\n\nThank you for an amazing start to the season, for every sing-along, every dance and all the good vibes. You make K1 what it is! 🥹✨\n\nMerry Christmas, friendssss! 🎅🎁\n\nAnd the party continues:\n🎁 𝐅𝐫𝐢𝐝𝐚𝐲, 𝟐𝟓.𝟏𝟐. | X-Mas Party from 7 p.m. w/ DJ Hufe\n☀️ 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Day Party Open Air – X-Mas Edition w/ Albi DJ\n🥨 𝐒𝐚𝐭𝐮𝐫𝐝𝐚𝐲, 𝟐𝟔.𝟏𝟐. | Stefansball from 7 p.m. w/ DJ Double Dee\n\n#k1 #k1_reischach #merrychristmas #allIwantforchristmas #singalong",
       "published": false
-    },
-    {
-      "id": "south-tyrol-events-2026-12-29-party-con-vin-brule-a-lutago",
-      "kind": "web",
-      "title": "Party con vin brulé a Lutago",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "location": "Valle Aurina",
-      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/eventi-alto-adige/pdp-evento.28554F7AC14E45008FA85FDDF8EF5AA3.party-con-vin-brule.valle-aurina",
-      "sourceId": "south-tyrol-events",
-      "sourceName": "Südtirol / Alto Adige Events",
-      "titles": {
-        "it": "Party con vin brulé a Lutago",
-        "de": "Glühweinparty in Luttach",
-        "en": "Mulled wine party in Luttach/Lutago"
-      },
-      "excerpt": "Programma: Fuoco da campo, pattinaggio su ghiaccio, curling su ghiaccio",
-      "eventId": "auto-2026-12-29-party-con-vin-brule-a-lutago",
-      "published": true
     },
     {
       "sourceId": "k1-instagram",
