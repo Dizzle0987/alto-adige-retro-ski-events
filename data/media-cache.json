@@ -1,6 +1,23 @@
 {
   "version": 1,
   "entries": {
+    "32268d706879c52ba2209a792ffa88308338ffab1ebe52e60c504b6a7a5f6f55": {
+      "checkedAt": "2026-12-31T14:38:38.787Z",
+      "assessment": {
+        "title": "Annuncio da verificare",
+        "status": "review",
+        "reason": "unclear-event-title",
+        "venue": "K1",
+        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
+        "evidence": {
+          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397784914.jpg?width=1024",
+          "page": "https://k-1.bz/en/",
+          "sha256": "eb4cfeabffa77256bbd2686aeb8046a13f58c08fa43651ddebe95ef82730816d",
+          "method": "image-ocr"
+        },
+        "excerpt": "u\n\nAl\n\ndalia”\n\nfi\n\nMein\n\nNa\n\nSN\n\nPS\n\n\"i\n\n|\n\nMr\n\nER\n\nJ\n\nSj\n\n\\l\n\ndy\n"
+      }
+    },
     "e86ffb30ceabd59f46740562fba32ff8f149cca03be9aba8ecc736190ecd9fda": {
       "checkedAt": "2026-12-28T16:47:19.139Z",
       "assessment": {
@@ -84,23 +101,6 @@
           "method": "image-ocr"
         },
         "excerpt": "we\n\nVv Rian\n\nL\n"
-      }
-    },
-    "32268d706879c52ba2209a792ffa88308338ffab1ebe52e60c504b6a7a5f6f55": {
-      "checkedAt": "2026-12-24T14:01:30.537Z",
-      "assessment": {
-        "title": "Annuncio da verificare",
-        "status": "review",
-        "reason": "unclear-event-title",
-        "venue": "K1",
-        "location": "K1 · Riscone / Reischach, Brunico / Bruneck",
-        "evidence": {
-          "url": "https://curator-assets.b-cdn.net/1600be38-4e01-4c92-8ccf-c12bdc55aa60/397784914.jpg?width=1024",
-          "page": "https://k-1.bz/en/",
-          "sha256": "eb4cfeabffa77256bbd2686aeb8046a13f58c08fa43651ddebe95ef82730816d",
-          "method": "image-ocr"
-        },
-        "excerpt": "u\n\nAl\n\ndalia”\n\nfi\n\nMein\n\nNa\n\nSN\n\nPS\n\n\"i\n\n|\n\nMr\n\nER\n\nJ\n\nSj\n\n\\l\n\ndy\n"
       }
     },
     "59d2c7b8300ab066a80e471cda6277928d7d6bc6f5d7bef2bd06cd6bd061bc17": {

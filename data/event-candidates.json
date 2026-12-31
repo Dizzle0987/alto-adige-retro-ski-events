@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-30",
+  "lastChecked": "2026-12-31",
   "summary": {
     "webSources": 30,
     "instagramSources": 16,
@@ -251,7 +251,8 @@
         },
         {
           "kind": "image",
-          "status": "cached"
+          "status": "read-for-review",
+          "method": "image-ocr"
         }
       ],
       "facebook": {
